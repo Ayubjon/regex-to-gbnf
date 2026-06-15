@@ -1,0 +1,44 @@
+{
+  "name": "regex-to-gbnf",
+  "version": "1.0.0",
+  "description": "Convert a regular expression into a GBNF grammar for constrained decoding with llama.cpp and local LLMs. Zero dependencies.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "regex-to-gbnf": "bin/cli.js"
+  },
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "src/",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "regex",
+    "gbnf",
+    "grammar",
+    "llama.cpp",
+    "llm",
+    "constrained-decoding",
+    "structured-output",
+    "regular-expression",
+    "bnf",
+    "local-llm"
+  ],
+  "author": "Ayubjon",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ayubjon/regex-to-gbnf.git"
+  }
+}
